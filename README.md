@@ -35,7 +35,7 @@ This project requires Python (v.3.7.12) and the following libraries installed:
 
 ### Data
 
-This project requires the download of tje "Malaria Cell Images Dataset" from the National Library of Medicine. 
+This project requires the download of the "Malaria Cell Images Dataset" from the National Library of Medicine. 
 
 ```
 !wget --no-check-certificate \
